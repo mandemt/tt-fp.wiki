@@ -3,6 +3,11 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 
 
 
+De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent te houden en geen onnodige extra waarden te krijgen.
+
+
+
+
 | Wat is je favoriete   soort huisdier?:                                                         | Hoofdletter / geen hoofdletter                                                              |
 
 | Wat is je oogkleur?:                                                                           | Hoofdletter / geen hoofdletter                                                              |
