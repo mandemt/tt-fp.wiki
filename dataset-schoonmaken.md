@@ -31,8 +31,7 @@ De variabelen:
  Vreemde tekens 
 14: Verschillende notaties voor dezelfde auto
 
-
-                                                                                    | Wat is je favoriete   soort huisdier?:                                                         | Hoofdletter / geen hoofdletter                                                              |
+| Wat is je favoriete   soort huisdier?:                                                         | Hoofdletter / geen hoofdletter                                                              |
 |------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | Wat is je oogkleur?:                                                                           | Hoofdletter / geen hoofdletter                                                              |
 | Wat is je favoriete windrichting?:                                                             | geen                                                                                        |
