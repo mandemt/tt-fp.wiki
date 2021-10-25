@@ -9,7 +9,7 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 
 
 | Wat is je favoriete   soort huisdier?:                                                         | Hoofdletter / geen hoofdletter                                                              |
-
+|------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | Wat is je oogkleur?:                                                                           | Hoofdletter / geen hoofdletter                                                              |
 | Wat is je favoriete windrichting?:                                                             | geen                                                                                        |
 | Op een schaal van 1 tot 10, hoeveel zin   heb je in de Tech Track?:                            | geen                                                                                        |
