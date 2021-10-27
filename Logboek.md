@@ -1,3 +1,5 @@
+### Dag 1 25 11 2021
+Eerste dag van het vak waarbij ik de dataset heb bekeken en heb 
 ### Dag 2 26 11 2021
 Het begon met het aanpassen van tekst. 
 
