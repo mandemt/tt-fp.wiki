@@ -7,7 +7,7 @@ dataset.splice(0, /\s+|[^a-z0-9]|wat| wil|is|je|wil|welke|welk| op |als|/gi, '')
 ```
 Dit was een voorbeeld van hoe ik het probeerde. Uiteindelijk werkte replace toch beter maar je kunt niet zomaar op de hele JSON file
  ```js 
-(let dataset) 
+let dataset
 ``` 
 een replace uitvoeren. Hoe het anders moet, ben ik nog niet achter en heb nog veel geprobeerd met kleine stukjes tekst, zoals de keys te bewerken en dat lukte wel maar kon niet bij de gehele dataset toegepast worden
 ### Dag 3 27 11 2021
