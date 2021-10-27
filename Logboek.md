@@ -1,6 +1,16 @@
 ### Dag 1 25 11 2021
-Eerste dag van het vak waarbij ik de dataset heb bekeken en heb 
+
+Wat er gedaan is:
+
+* Introductie gehad over het blok en de vakken.
+* Repository gemaakt, gecloned op de schijf en in VSC geopend.
+* Dataset aangevuld met eigen data, dataset geanalyseerd.
+* problemen in de dataset beschreven.
+* Package.json ingesteld met de nodige informatie.
+* Dataset in repository gezet en geladen met een require en aangeroepen na npm start.
+
 ### Dag 2 26 11 2021
+
 Het begon met het aanpassen van tekst. 
 
 ```js
