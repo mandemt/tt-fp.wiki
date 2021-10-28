@@ -30,3 +30,9 @@ Heb veel problemen gehad met het ophalen van alle data uit het .json bestand en 
 ### dag 4 28 10 2021
 
 De uitleg over chaining heeft mij geholpen om verder te komen dan waar ik vast liep. Ik heb aan het begin van de dag MAMP gebruikt om via de HTML pagina in de browser de console te kunnen bekijken en ben zo verder gegaan. Het voorbeeld uit het begin van de les over chaining leerde mij hoe ik alle keys uit de dataset kan halen en door een functie te laten lopen, waar ik de dagen hiervoor alleen maar moeite mee heb gehad. Ik heb daarom om verder te komen dit example gebruikt om mijn eigen functies (spaties verwijderen, hoofdletters verwijderen en lege waarden te veranderen naar 'no data' ) te op te bouwen en door te werken aan het opschonen van de dataset. Ik weet nu hoe ik keys in een functie kan laten lopen en te verwerken met een return. Eerst veel problemen gehad met de opeenvolgende functies omdat alleen de eerste functie werkte, maar dat kwam doordat ik eerst geen return gebruikte maar een console.log omdat ik wilde zien wat er nou precies gebeurt.
+Nu kan ik de antwoorden op een vraag naar keuze stellen door het zo te selecteren:
+```js
+woord = removeSpaces(data['Op welke verdieping van het TTH studeer je het liefst?']);
+
+```
+variabele `woord` laat ik dan door drie functies lopen en daarmee wordt het opgeschoond
