@@ -1,4 +1,4 @@
-### Dag 1 25 11 2021
+### Dag 1 25 10 2021
 
 Wat er gedaan is:
 
@@ -9,7 +9,7 @@ Wat er gedaan is:
 * Package.json ingesteld met de nodige informatie.
 * Dataset in repository gezet en geladen met een require en aangeroepen na npm start.
 
-### Dag 2 26 11 2021
+### Dag 2 26 10 2021
 
 Het begon met het aanpassen van tekst. 
 
@@ -25,3 +25,8 @@ een replace uitvoeren. Hoe het anders moet, ben ik nog niet achter en heb nog ve
 ### Dag 3 27 11 2021
 
 Heb veel problemen gehad met het ophalen van alle data uit het .json bestand en met name om deze vervolgens te bewerken. Heb replace geprobeerd voor lange tijd, dit ging goed maar deze gegevens niet bewerken en ze vervolgens weer naast de antwoorden te zetten. Na veel tijd heb ik gekeken naar object.assign. De basis kon ik snel uitvoeren maar was ook weer veel trial & error. Dit houdt ik wel in gedachten voor later. Daarna besloot ik om een localhost te starten met een index.html die geserveerd wordt zodat ik de data wat beter kan zien dan in de terminal met alle errors erbij. Ik heb EJS als template gebruikt en dat is moeilijk om js-gerelateerde objecten te renderen omdat overal de <% en %> tags omheen moeten. Nu heb ik als tip gekregen om MAMP te downloaden zodat ik in een HTML pagina de console kan gebruiken om duidelijk de data te bewerken en te zien.
+
+
+### dag 4 28 10 2021
+
+De uitleg over chaining heeft mij geholpen om verder te komen dan waar ik vast liep. Ik heb aan het begin van de dag MAMP gebruikt om via de HTML pagina in de browser de console te kunnen bekijken en ben zo verder gegaan. Het voorbeeld uit het begin van de les over chaining leerde mij hoe ik alle keys uit de dataset kan halen en door een functie te laten lopen, waar ik de dagen hiervoor alleen maar moeite mee heb gehad. Ik heb daarom om verder te komen dit example gebruikt om mijn eigen functies (spaties verwijderen, hoofdletters verwijderen en lege waarden te veranderen naar 'no data' ) te op te bouwen en door te werken aan het opschonen van de dataset. Ik weet nu hoe ik keys in een functie kan laten lopen en te verwerken met een return. Eerst veel problemen gehad met de opeenvolgende functies omdat alleen de eerste functie werkte, maar dat kwam doordat ik eerst geen return gebruikte maar een console.log omdat ik wilde zien wat er nou precies gebeurt.
