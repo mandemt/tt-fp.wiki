@@ -36,3 +36,4 @@ woord = removeSpaces(data['Op welke verdieping van het TTH studeer je het liefst
 
 ```
 variabele `woord` laat ik dan door drie functies lopen en daarmee wordt het opgeschoond
+Als er geen data is, komt er 'no data' te staan, net als bij veel nieuwsberichten die je ziet bijvoorbeeld map graphs
