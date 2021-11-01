@@ -67,5 +67,11 @@ let lijst = document.createElement("li")
 		document.body.appendChild(lijst)
 ```
 
+### dag 6 1 11 2021
+
+Het lukt mij niet om de API direct aan de praat te krijgen op mijn lokale server. Daarom heb ik goed de documentatie gelezen en in ieder geval geprobeerd om de API in de browser met een URL te bereiken. De API komt van brickset.com en geeft inzicht in alle lego sets die publiekelijk zijn uitgegeven. 
+De API die ik gebruik is alleen toegankelijk met een API key en een user hash (een soort versleuteling) die in de URL meegegeven moet worden.
+De URL begint met de api server die je wilt bereiken. Die geef je parameters mee, om te beginnen de method. De methods staan in de documentatie. Een voorbeeld is getSets. Hiermee krijg je alle sets die voldoen aan de params die je meegeeft. Daarna komt in de URL de apiKey= te staan waar je de key meegeeft die ik via de mail heb gehad. Ook moet je ingelogd zijn met een Brickset Account. Deze hash kan ik bekijken met de method checkUserHash waarbij ik moet inloggen met mijn gegevens en dan de hash krijg. Als ik dus de URL met method, apiKey en userHash invoer, kan ik zoeken op sets uit bijvoorbeeld alles van het thema city uit 2020 en 2021 met de volgende params:  {'theme':'City','year':'2020,2021'} Je kunt nog veel meer parameters toevoegen om te zorgen dat je verfijnd in de resultaten. 
+
 
  
