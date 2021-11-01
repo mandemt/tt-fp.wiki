@@ -46,16 +46,16 @@ Ik heb een input gemaakt waar ik een vraag kan invullen uit de dataset. De conso
 ```js
 function changeStringToNumber(string) {
 
-		if(string === 'geen' | string === 'thuis' | string === 'niet') { // oplossen foute data
+	if(string === 'geen' | string === 'thuis' | string === 'niet') { // oplossen foute data
 			return string.replace(string, 'no data')
-		}	
+	}	
 
-		if( string ==='eerste') { // oplossen synoniemen en variaties voor 1
+	if( string ==='eerste') { // oplossen synoniemen en variaties voor 1
 			string = string.replace(string, 1) // Het synoniem wordt vervangen door de content 3
 			return Number(string)	// het datatype gaat van string naar Number
-		}
-
-
+	}
 
 
 ```
+
+Uiteindelijk wil ik de data ook printen in een lijst. Dit kan met 
