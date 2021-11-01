@@ -66,4 +66,6 @@ let lijst = document.createElement("li")
 		lijst.textContent = volledig
 		document.body.appendChild(lijst)
 ```
+
+
  
