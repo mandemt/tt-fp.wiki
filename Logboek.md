@@ -58,7 +58,12 @@ function changeStringToNumber(string) {
 
 ```
 
-Uiteindelijk wil ik de data ook printen in een lijst. Dit kan door een nieuw element aangemaakt wat de lijst wordt in HTML  <li>.
+Uiteindelijk wil ik de data ook printen in een lijst. Dit kan door een nieuw element aangemaakt wat de lijst wordt in HTML  `<li>`.
 De content van dit element wordt dan gevuld met de gefilterde data variabele waardoor deze lijst geprint wordt.
 Het enige probleem waar ik nog tegenaanloop, is dat de data niet ververst als ik een nieuwe vraag in het input formulier stuur.
+```js
+let lijst = document.createElement("li")
+		lijst.textContent = volledig
+		document.body.appendChild(lijst)
+```
  
