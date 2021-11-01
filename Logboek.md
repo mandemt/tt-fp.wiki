@@ -37,3 +37,25 @@ woord = removeSpaces(data['Op welke verdieping van het TTH studeer je het liefst
 ```
 variabele `woord` laat ik dan door drie functies lopen en daarmee wordt het opgeschoond
 Als er geen data is, komt er 'no data' te staan, net als bij veel nieuwsberichten die je ziet bijvoorbeeld map graphs
+
+
+### dag 5 29 10 2021
+
+Ik heb een input gemaakt waar ik een vraag kan invullen uit de dataset. De console.log stuurt dan een lijst terug met de antwoorden op deze vraag uit de dataset. Ik had veel moeite met de vraag 'Op welke verdieping van het TTH studeer je het liefst?', omdat er ook strings als antwoorden werden gegeven. Deze heb ik omgezet naar een getal, zo werd '2deverddieping' 2. Het probleem was alleen dat het type data nog geen Number was, maar een string. Dit zet ik om met dit command:
+
+```js
+function changeStringToNumber(string) {
+
+		if(string === 'geen' | string === 'thuis' | string === 'niet') { // oplossen foute data
+			return string.replace(string, 'no data')
+		}	
+
+		if( string ==='eerste') { // oplossen synoniemen en variaties voor 1
+			string = string.replace(string, 1) // Het synoniem wordt vervangen door de content 3
+			return Number(string)	// het datatype gaat van string naar Number
+		}
+
+
+
+
+```
