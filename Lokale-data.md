@@ -1,3 +1,17 @@
+### Modules
+Onderstaande functies en variabelen worden uit een ander bestand dan `index.js` gehaald.
+
+`dataOpschonen(vraag)` uit modules/dataopschonen.js
+
+`function voorkomDubbeleWaarden` uit modules/dubbelewaarden.js
+
+`function sorteren` uit modules/fixsorteren.js
+
+`function stringNaarNummer` uit modules/stringnaarnummer.js
+
+`function verwijderHoofdletters` uit modules/verwijderhoofdletters.js
+
+`function verwijderSpaties` uit modules/verwijderspaties.js
 
 ### Variabelen
 * index.js:
