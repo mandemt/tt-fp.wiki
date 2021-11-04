@@ -5,7 +5,7 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 
 De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent te houden en geen onnodige extra waarden te krijgen.
 
-
+De analyse gaat over de waarden die ik verwacht en zie dat in de dataset voorkomt.
 
 
 | Variabele                                                        | Probleem                                                             |
