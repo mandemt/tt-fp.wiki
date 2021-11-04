@@ -11,12 +11,12 @@
 
 > <a href="https://github.com/mandemt/tt-fp/wiki/Datasets-analyse">Data analyse </a>
 
-> <a href="">Andere methoden dan in de main code </a>
+> <a href="https://github.com/mandemt/tt-fp/wiki/Andere-methoden">Methoden en benaderingen </a>
 
 ### Theorie
 
-> <a href="">Chaining </a>
+> <a href="https://github.com/mandemt/tt-fp/wiki/Chaining">Chaining </a>
 
-> <a href="">Promises </a>
+> <a href="https://github.com/mandemt/tt-fp/wiki/Promises">Promises </a>
 
-> <a href="">Manieren van JSON data ophalen </a>
+
