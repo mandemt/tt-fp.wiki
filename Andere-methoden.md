@@ -13,14 +13,16 @@ MAMP server. Dit is de uiteindelijke methode die ik heb gebruikt want hiermee ka
 
 #### Data inladen
 
+Een `require` werkt prima voor het inladen van de data en kan snel gebruikt worden als variabele.
 
 ```js
 var dataset = require('./tt-dataset.json')
 ```
-Een `require` werkt prima voor het inladen van de data en kan snel gebruikt worden als variabele.
-
+Fetch is juist handig om te zorgen dat bij een succesvolle of mislukte actie er een andere functie wordt uitgevoerd. Bij require zal het document namelijk niet lopen als de dataset niet bereikt kan worden.
 ```js
-
+fetch('http://localhost:8888/tt-dataset.json') // laadt het JSON bestand in
+		.then(data => data.json()) // als dit gelukt is, zal het het opgehaalde bestand omzetten in een json type 
+		.then(data => { // daarna wordt er iets met de data gedaan.
 
 ```
 #### Door de data loopen
