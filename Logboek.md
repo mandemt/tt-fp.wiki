@@ -89,4 +89,6 @@ De een na laatste dag om aan het project te werken was voor mij erg druk, de cod
 
 ### dag 9 4 11 2021
 
+De laatste dag voor het mondeling heb ik enorm veel data opgeschoond en alles werkt nu foutloos. Verder de wiki opgezet en veel van het proces erin gezet, verder meer structuur aangebracht en sporen van oude benaderingen van de opdracht weggehaald voor een duidelijkere repository en de readme zit nu in elkaar met afebeeldingen. en maar om 15:00 ingeleverd en naar huis gegaan. 
+
  
