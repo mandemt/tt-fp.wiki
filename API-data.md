@@ -1,3 +1,13 @@
+### Modules
+Onderstaande functies en variabelen worden vanuit een ander bestand dan index.js gebruikt.
+
+`API_KEY` - uit apikey.js
+
+`function zoekFilter()` uit zoekfilter.js
+
+`maakRequest(id)` uit gebruikdata.js
+
+
 ### Variabelen
 
 * API/index2.js
