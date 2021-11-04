@@ -27,15 +27,32 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 
 
 ### API data analyse
-
+De API omvat haast de hele inhoud van het Rijksmuseum + kunstwerken die niet tentoongesteld zijn met alle eigenschappen ervan. Hierdoor zijn er ongelooflijk veel variabelen en heb ik er dus een paar uitgekozen om te analyseren.
 <table>
+<tr>
 <th>Variabele</th>
 <th>Probleem</th>
-<tr>title</tr>
-<tr>webImage.url</tr>
-<tr>productionPlaces</tr>
-<tr></tr>
-<tr></tr>
+<tr>
+<tr>
+<td>title</td>
+<td>Geen, de titel is excact hoe het hoort. Je kunt een titel naar mijn mening niet aanpassen omdat elke titel uniek hoort te zijn </td>
+</tr>
+<tr>
+<td>webImage.url</td>
+<td>Kunstwerk kan geen beschikbare afbeelding hebben, waardoor de url ook niet zal bestaan en undefined kan worden</td>
+</tr>
+<tr>
+<td>productionPlaces</td>
+<td>Er kunnen meer plaatsen zijn waar een kunstwerk gemaakt is </td>
+</tr>
+<tr>
+<td>longTitle</td>
+<td>De titel bevat een jaartal, maar er is geen aparte variabele voor het jaartal dus daar kan niet op gefilterd worden.</td>
+</tr>
+<tr>
+<td>id</td>
+<td>ID moet uniek zijn en kan niet gevonden worden als hier aan gerommeld wordt zonder een aparte functie wat onnodig werk is</td>
+</tr>
 
 
 
