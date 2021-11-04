@@ -29,6 +29,14 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 ### API data analyse
 
 <table>
-<td>Vraag</td>
-<td>Probleem</td>
+<th>Variabele</th>
+<th>Probleem</th>
+<tr>title</tr>
+<tr>webImage.url</tr>
+<tr>productionPlaces</tr>
+<tr></tr>
+<tr></tr>
+
+
+
 </table>
