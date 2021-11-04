@@ -54,6 +54,6 @@ De API omvat haast de hele inhoud van het Rijksmuseum + kunstwerken die niet ten
 <td>ID moet uniek zijn en kan niet gevonden worden als hier aan gerommeld wordt zonder een aparte functie wat onnodig werk is</td>
 </tr>
 
-
-
 </table>
+
+Het doel is dus om functies te schrijven die zorgen dat deze problemen niet meer zichtbaar zijn bij de nieuwe waarden.
