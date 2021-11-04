@@ -9,7 +9,7 @@
 
 > <a href="https://github.com/mandemt/tt-fp/wiki/Logboek">Logboek </a>
 
-> <a href="https://github.com/mandemt/tt-fp/wiki/dataset-schoonmaken">Data analyse </a>
+> <a href="https://github.com/mandemt/tt-fp/wiki/Datasets-analyse">Data analyse </a>
 
 > <a href="">Andere methoden dan in de main code </a>
 
