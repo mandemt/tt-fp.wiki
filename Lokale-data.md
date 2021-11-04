@@ -1,7 +1,7 @@
 ### Modules
 Onderstaande functies en variabelen worden uit een ander bestand dan `index.js` gehaald.
 
-`dataOpschonen(vraag)` uit modules/dataopschonen.js
+`function dataOpschonen(vraag)` uit modules/dataopschonen.js
 
 `function voorkomDubbeleWaarden` uit modules/dubbelewaarden.js
 
