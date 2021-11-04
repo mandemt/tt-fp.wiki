@@ -28,3 +28,7 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 
 ### API data analyse
 
+<table>
+<td>Vraag</td>
+<td>Probleem</td>
+</table>
