@@ -24,3 +24,7 @@ De dataset kan op meerdere manieren verbeterd worden om de antwoorden consistent
 | Wat wilde je later worden als je groot   bent, maar nu toen je zelf 8 jaar was.:               | Verschillende notaties voor hetzeflde beroep, Hoofdletter / geen hoofdletter                |
 | Kaas is ook een zoogdier?:                                                                     | Vreemde tekens                                                                              |
 | Als je later een auto zou kopen, van welk   merk zou deze dan zijn?:                           | 14: Verschillende notaties voor dezelfde auto                                               |
+
+
+### API data analyse
+
