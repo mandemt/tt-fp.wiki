@@ -1,5 +1,5 @@
 ### Documentatie
 
-* [https://github.com/mandemt/tt-fp/wiki/API-data](API data documentatie)
+* <a href="https://github.com/mandemt/tt-fp/wiki/Lokale-data">Lokale data cleaning documentatie </a>
 
-*[https://github.com/mandemt/tt-fp/wiki/Lokale-data](Lokale data documentatie)
+* <a href="https://github.com/mandemt/tt-fp/wiki/API-data">API data cleaning documentatie</a>
